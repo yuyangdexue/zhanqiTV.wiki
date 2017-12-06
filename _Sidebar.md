@@ -1,1 +1,1 @@
-* [[test|https://github.com/yuyangdexue/zhanqiTV]]  
+* [[test|https://github.com/yuyangdexue/zhanqiTV/wiki/test]]  
